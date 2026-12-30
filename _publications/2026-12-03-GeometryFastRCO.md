@@ -9,6 +9,6 @@ date: 2027-12-03
 authors:
   - Jad Soucar
   - Miles Frank
-publication_status: "Submitted, Under Review"
+publication_status: "Under review"
 paperurl: '/files/GeometryFastRCO.pdf'
 ---
