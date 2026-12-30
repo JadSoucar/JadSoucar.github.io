@@ -1,25 +1,22 @@
 {
-  "name": "academic-pages",
+  "name": "jad-soucar-website",
   "version": "0.8.1.1",
-  "description": "Academic Pages Mistakes Jekyll theme npm build scripts",
+  "description": "JavaScript build tools for Jad Soucar's Jekyll website",
   "repository": {
     "type": "git",
-    "url": "https://github.com/academicpages/academicpages.github.io"
+    "url": "https://github.com/JadSoucar/JadSoucar.github.io"
   },
   "keywords": [
     "jekyll",
     "theme",
     "minimal"
   ],
-  "contributors": [
-    "Michael Rose",
-    "Robert Zupko"
-  ],
+  "contributors": ["Jad Soucar"],
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/academicpages/academicpages.github.io/issues"
+    "url": "https://github.com/JadSoucar/JadSoucar.github.io/issues"
   },
-  "homepage": "https://github.com/academicpages/academicpages.github.io",
+  "homepage": "https://jadsoucar.github.io",
   "engines": {
     "node": ">= 0.10.0"
   },

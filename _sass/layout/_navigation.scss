@@ -189,6 +189,23 @@
     }
   }
 
+  .masthead__menu-item--lg a {
+    color: var(--global-link-color);
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+
+    &:hover {
+      color: var(--global-link-color-hover);
+    }
+  }
+
+  .site-brand-icon {
+    width: 1.35em;
+    height: 1.35em;
+    flex: 0 0 auto;
+  }
+
   button {
     position: absolute;
     height: 2.5rem;
@@ -243,7 +260,8 @@
         left: 0;
         bottom: 0;
         height: 4px;
-        background: var(--global-border-color);
+        background: var(--global-link-color);
+        opacity: 0.25;
         width: 100%;
         -webkit-transition: $global-transition;
         transition: $global-transition;
