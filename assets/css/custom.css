@@ -1,4 +1,8 @@
 /* Default light mode */
+html {
+  zoom: 75%;
+}
+
 .page__footer {
   border-top: none;
   padding: 1.5em 0;
