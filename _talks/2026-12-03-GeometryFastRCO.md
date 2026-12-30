@@ -1,5 +1,5 @@
 ---
-title: "The Geometry of Fast Robust Combinatorial Optimization"
+title: "Geometry of Fast Robust Combinatorial Optimization"
 collection: talks
 type: "Talk"
 permalink: /talks/2026-12-03-GeometryFastRCO/
