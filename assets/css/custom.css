@@ -8,6 +8,10 @@ html {
   padding: 1.5em 0;
 }
 
+.page__content p.indented-bio {
+  text-indent: 2em;
+}
+
 .page__footer .wrapper {
   max-width: 800px;
   margin: 0 auto;
