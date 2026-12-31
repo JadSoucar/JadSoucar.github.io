@@ -60,7 +60,7 @@
 
     {% if post.collection == 'publications' %}
       {% if post.abstract %}
-        <details class="publication-abstract">
+        <details class="publication-abstract" open>
           <summary>Abstract</summary>
           <p>{{ post.abstract | escape }}</p>
         </details>
